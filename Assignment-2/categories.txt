@@ -11,6 +11,7 @@ corpus_Pop/Taylor-Swift-Cruel-Summer.txt Pop
 corpus_Pop/Sabrina-Carpenter-Bed-Chem.txt Pop
 corpus_Pop/Rihanna-Disturbia.txt Pop
 corpus_Pop/Olivia-Rodrigo-Stupid-Song.txt Pop
+corpus_Pop/SZA-Brocken-Clocks.txt Pop
 corpus_Pop/Lady-Gaga-Abracadabra.txt Pop
 corpus_Pop/Doja-Cat-Agora-Hills.txt Pop
 corpus_Pop/Billie-Eilish-CHIHIRO.txt Pop
