@@ -7,6 +7,7 @@ corpus_Rap/Drake-Shabang.txt Rap
 corpus_Rap/A$AP-Rockie-Goldie.txt Rap
 corpus_Rap/21-Savage-Glock-In-My-Lap.txt Rap
 corpus_Rap/2Pac-Do-For-Love.txt Rap
+corpus_Rap/Juice-WRLD-Robbery Rap
 corpus_Pop/Taylor-Swift-Cruel-Summer.txt Pop
 corpus_Pop/Sabrina-Carpenter-Bed-Chem.txt Pop
 corpus_Pop/Rihanna-Disturbia.txt Pop
