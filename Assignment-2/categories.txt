@@ -1,19 +1,19 @@
 
-song-lyrics/Travis-Scott-Drugs-You-Should-Take-Them
-song-lyrics/Playboi-Carti-Stop-Breathing
-song-lyrics/Lil-Uzi-Vert-20-Mins
-song-lyrics/Kendrick-Lamar-Money-Trees
-song-lyrics/Eminem-tone-deaf
-song-lyrics/Drake-Shabang
-song-lyrics/A$AP-Rockie-Goldie
-song-lyrics/21-Savage-Glock-In-My-Lap
-song-lyrics/2Pac-Do-For-Love
-song-lyrics/Taylor-Swift-Cruel-Summer
-song-lyrics/Sabrina-Carpenter-Bed-Chem
-song-lyrics/Rihanna-Disturbia
-song-lyrics/Olivia-Rodrigo-Stupid-Song
-song-lyrics/Lady-Gaga-Abracadabra
-song-lyrics/Doja-Cat-Agora-Hills
-song-lyrics/Billie-Eilish-CHIHIRO
-song-lyrics/Beyonce-Formation
-song-lyrics/Ariana-Grande-Breathin
+song-lyrics/Travis-Scott-Drugs-You-Should-Take-Them.txt Rap
+song-lyrics/Playboi-Carti-Stop-Breathing.txt Rap
+song-lyrics/Lil-Uzi-Vert-20-Mins.txt Rap
+song-lyrics/Kendrick-Lamar-Money-Trees.txt Rap
+song-lyrics/Eminem-tone-deaf.txt Rap
+song-lyrics/Drake-Shabang.txt Rap
+song-lyrics/A$AP-Rockie-Goldie.txt Rap
+song-lyrics/21-Savage-Glock-In-My-Lap.txt Rap
+song-lyrics/2Pac-Do-For-Love.txt Rap
+song-lyrics/Taylor-Swift-Cruel-Summer.txt Pop
+song-lyrics/Sabrina-Carpenter-Bed-Chem.txt Pop
+song-lyrics/Rihanna-Disturbia.txt Pop
+song-lyrics/Olivia-Rodrigo-Stupid-Song.txt Pop
+song-lyrics/Lady-Gaga-Abracadabra.txt Pop
+song-lyrics/Doja-Cat-Agora-Hills.txt Pop
+song-lyrics/Billie-Eilish-CHIHIRO.txt Pop
+song-lyrics/Beyonce-Formation.txt Pop
+song-lyrics/Ariana-Grande-Breathin.txt Pop
